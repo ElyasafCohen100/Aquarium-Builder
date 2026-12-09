@@ -1,13 +1,9 @@
-import "./App.css";
-import HomePage from "./pages/HomePage";
-import MainLayout from "./layout/MainLayout";
-
-
 export default function App() {
-
+    
   return (
-    <MainLayout>
-      <HomePage />
-    </MainLayout>
-  );
+        <div>
+            <h1>🐠 AquariumBuilder 2.0 🐠</h1>
+            <p>Welcome to our new aquarium!</p>
+        </div>
+    );
 }
