@@ -123,11 +123,11 @@ namespace AquariumBuilder.Backend.Services.Aquarium
                 recommendations.Add("Add biological media to the aquarium to support beneficial bacteria growth.➕🦠 ");
             }
 
-            // ==== if there is fishes ==== //
+            // ==== if there is fishes (running on the fish list) ==== //
             foreach (FishModel fish in aquarium.FishesList)
             {
                 // ==== check the count of Decoration for the fish ==== //
-                if (!this._aquariumValidationService.IsDecorationsValidForFish(fish, aquarium.DecorationsCount))
+                if (!this._aquariumValidationService.IsDecorationsValidForFish(fish.MinDecorationsRequired, aquarium.DecorationsCount))
                 {
                     warnings.Add($"⛔Aquarium is not healthy⛔ - Not enough decorations for fish named: '{fish.Name}'.🐟");
                     recommendations.Add($"Add more decorations to meet the needs of fish named: '{fish.Name}'.➕");

@@ -7,7 +7,6 @@ namespace AquariumBuilder.Backend.Services.Aquarium
 {
     public class AquariumValidationService : IAquariumValidationService
     {
-
         public bool HasBiologicalMedia(int fishCount, bool hasBiologicalMedia)
         {
             if (fishCount > 0 && !hasBiologicalMedia)
@@ -17,13 +16,9 @@ namespace AquariumBuilder.Backend.Services.Aquarium
             return true;
         }
 
-        public bool IsDecorationsValidForFish(FishModel fishModel, int decorationsCount)
+        public bool IsDecorationsValidForFish(int minDecorationsRequired, int decorationsCount)
         {
-            if (fishModel == null)
-            {
-                return false;
-            }
-            return decorationsCount >= fishModel.MinDecorationsRequired;
+            return decorationsCount >= minDecorationsRequired;
         }
 
         public bool IsSchoolingFishCountValid(bool isSchoolFish, int currentCountSchoolFish, int minSchoolSize)
@@ -42,3 +37,4 @@ namespace AquariumBuilder.Backend.Services.Aquarium
         }
     }
 }
+    

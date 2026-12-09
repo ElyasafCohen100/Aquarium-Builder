@@ -8,8 +8,9 @@ namespace AquariumBuilder.Backend.Models.Fish
     public class FishModel
     {
         public Guid Id { get; set; }
+
         public string Name { get; set; } = string.Empty;
-        public string Species { get; set; } = string.Empty;
+        public string Species { get; set; } = string.Empty; // Guppy,Tetra, etc.. 
 
         public bool IsAlive { get; set; }
         public int AgeInDays { get; set; }

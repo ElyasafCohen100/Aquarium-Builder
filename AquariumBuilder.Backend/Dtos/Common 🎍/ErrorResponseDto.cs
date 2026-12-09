@@ -2,8 +2,8 @@
 {
     public class ErrorResponseDto
     {
-        public int StatusCode { get; set; }
-        public string Error { get; set; } = string.Empty;
-        public string Message { get; set; } = string.Empty;
+        public int StatusCode { get; set; } // For example: "404"
+        public string Error { get; set; } = string.Empty; // For example: "KeyNotFoundException"
+        public string Message { get; set; } = string.Empty; // For example: "Fish not found"
     }
 }

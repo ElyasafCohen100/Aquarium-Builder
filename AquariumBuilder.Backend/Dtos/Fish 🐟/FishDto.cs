@@ -1,6 +1,6 @@
 ﻿using AquariumBuilder.Backend.Enums;
-using AquariumBuilder.Backend.Enums.Aquarium;
 using AquariumBuilder.Backend.Enums.Fish;
+using AquariumBuilder.Backend.Enums.Aquarium;
 
 namespace AquariumBuilder.Backend.Dtos.Fish
 {
@@ -13,7 +13,6 @@ namespace AquariumBuilder.Backend.Dtos.Fish
 
         public bool IsAlive { get; set; }
         public int AgeInDays { get; set; }
-
         public int MinDecorationsRequired { get; set; }
 
         public bool IsSchoolingFish { get; set; }
